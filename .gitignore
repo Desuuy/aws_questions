@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+.venv/
+
+# PDF source files (don't upload to GitHub)
+source/
+
+# Temp/build files
+extracted.txt
+extracted_utf8.txt
+parse_questions.py
+build_html.py
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
